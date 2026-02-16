@@ -21,7 +21,11 @@ custom-panic = []
 
 [dependencies]
 anchor-lang = "0.32.1"
-solana-gpt-oracle = { version="0.1.1", features = ["cpi"] }
+solana-gpt-oracle = { git = "https://github.com/magicblock-labs/super-smart-contracts", features = ["cpi"] }
+tuktuk-program = { git = "https://github.com/devwraithe/tuktuk", branch = "chore/bump-versions", package = "tuktuk-program" }
+
+# solana-gpt-oracle = { version="0.1.1", features = ["cpi"] }
+# tuktuk-program = { git = "https://github.com/helium/tuktuk.git", rev = "112afe5e80aff8199c3b779203b76b35d97c42d1" }
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

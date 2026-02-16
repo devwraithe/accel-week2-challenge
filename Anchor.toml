@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-accel_week2_challenge = "4p48vRwiT2WYU7zcMk6C9wMSzMAC9GARQsFkwk5SRW3q"
+accel_week2_challenge = "XaLusbhmtTL1cRv4bnexyEAPCVne8kXiqsDBc1rWkBY"
 
 [programs.localnet]
 accel_week2_challenge = "2qpnJXySMHRbeCKpVC6HGYcr6EGzkKa4hxZVJtbc4qGk"
