@@ -17,7 +17,7 @@ use tuktuk_program::{
 #[derive(Accounts)]
 pub struct Schedule<'info> {
     #[account(mut)]
-    payer: Signer<'info>,
+    pub payer: Signer<'info>,
     /// CHECK: Checked in oracle program
     #[account(mut)]
     pub interaction: AccountInfo<'info>,
@@ -76,7 +76,7 @@ impl<'info> Schedule<'info> {
             CpiContext::new_with_signer(
                 self.tuktuk_program.to_account_info(),
                 QueueTaskV0 {
-                    payer: self.queue_authority.to_account_info(),
+                    payer: self.payer.to_account_info(),
                     queue_authority: self.queue_authority.to_account_info(),
                     task_queue: self.task_queue.to_account_info(),
                     task_queue_authority: self.task_queue_authority.to_account_info(),
