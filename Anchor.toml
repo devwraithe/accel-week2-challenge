@@ -5,6 +5,9 @@ package_manager = "yarn"
 resolution = true
 skip-lint = false
 
+[programs.devnet]
+accel_week2_challenge = "XaLusbhmtTL1cRv4bnexyEAPCVne8kXiqsDBc1rWkBY"
+
 [programs.localnet]
 accel_week2_challenge = "2qpnJXySMHRbeCKpVC6HGYcr6EGzkKa4hxZVJtbc4qGk"
 
@@ -12,7 +15,7 @@ accel_week2_challenge = "2qpnJXySMHRbeCKpVC6HGYcr6EGzkKa4hxZVJtbc4qGk"
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
